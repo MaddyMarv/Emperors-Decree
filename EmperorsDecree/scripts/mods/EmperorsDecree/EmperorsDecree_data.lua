@@ -88,6 +88,12 @@ return {
 						default_value = true,
 						tooltip = "allow_class_skitarii_description",
 					},
+					{
+						setting_id = "allow_class_dauntless",
+						type = "checkbox",
+						default_value = true,
+						tooltip = "allow_class_dauntless_description",
+					},
 				},
 			},
 			{

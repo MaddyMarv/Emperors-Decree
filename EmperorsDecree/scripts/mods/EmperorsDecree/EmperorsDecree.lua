@@ -12,6 +12,7 @@ local ARCHETYPE_DISPLAY_NAMES = {
 	broker = "HIVE SCUM",
 	adamant = "ADAMANT",
 	cryptic = "SKITARII",
+	dauntless = "DAUNTLESS",
 }
 
 local function _notify(text, is_on_load)
@@ -88,6 +89,8 @@ local function _is_profile_eligible(profile)
 		return mod:get("allow_class_adamant")
 	elseif arch_name == "cryptic" then
 		return mod:get("allow_class_skitarii")
+	elseif arch_name == "dauntless" then
+		return mod:get("allow_class_dauntless")
 	end
 
 	return false

@@ -86,6 +86,12 @@ return {
 	allow_class_skitarii_description = {
 		en = "Allow Skitarii operatives to be chosen.",
 	},
+	allow_class_dauntless = {
+		en = "Allow Dauntless",
+	},
+	allow_class_dauntless_description = {
+		en = "Allow Dauntless operatives to be chosen.",
+	},
 	filter_max_level_only = {
 		en = "Over Level 30 Characters Only",
 	},

@@ -18,6 +18,7 @@ Randomly chooses an operative and a saved loadout preset according to the divine
 - Allow Hive Scum
 - Allow Adamant
 - Allow Skitarii
+- Allow Dauntless
 
 **Loadout Decrees**
 - Also Randomize Saved Preset on Operative Reroll
